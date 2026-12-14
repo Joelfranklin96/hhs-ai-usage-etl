@@ -1,0 +1,9 @@
+# Python 3.11. Versions are pinned because the outputs must match Excel bit for bit;
+# scripts/excel_io.py also patches openpyxl internals, so re-run validation after upgrading.
+pandas==3.1.2
+numpy==2.4.6
+python-dateutil==4.0.0
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+tzdata==2026.6
+pytest==9.2.0

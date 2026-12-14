@@ -1,0 +1,14 @@
+# Vendor data contains staff e-mail addresses: never commit it. Folders are kept via .gitkeep.
+data/**/*
+!data/**/
+!data/**/.gitkeep
+
+logs/*
+!logs/.gitkeep
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+~$*.xlsx
